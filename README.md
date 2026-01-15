@@ -43,16 +43,19 @@ The following features are covered by automated tests:
 ---
 
 ## Project Structure
-.
+
+```text
+playwright-todo-challenge
 ├── tests
-│ ├── config.ts
-│ ├── todo.add.spec.ts
-│ ├── todo.complete.spec.ts
-│ └── todo.delete.spec.ts
+│   ├── config.ts
+│   ├── todo.add.spec.ts
+│   ├── todo.complete.spec.ts
+│   └── todo.delete.spec.ts
 ├── playwright.config.ts
 ├── package.json
+├── package-lock.json
 └── README.md
-
+```
 
 ---
 
