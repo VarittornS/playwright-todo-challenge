@@ -1,0 +1,1 @@
+export const BASE_URL = 'https://abhigyank.github.io/To-Do-List/';
